@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mitchell Blancas | UX & Web Design Student</title>
+    <meta name="description" content="Portfolio of Mitchell Blancas, an aspiring UX/Web Designer blending design, 3D art, and code.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header>
+        <div class="logo" style="display: flex; align-items: center;">
+            Mitchell Blancas 
+            <span style="font-size: 0.8rem; color: var(--accent-color); font-family: var(--font-mono); font-weight: 600; margin-left: 1rem;">NUTLEY, NJ | Open to UX Design and Web Design Internships</span>
+        </div>
+        <nav aria-label="Main Navigation">
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="#workflow">Process</a></li>
+                <li><a href="#projects">Work</a></li>
+                <li><a href="#" onclick="openContactModal(event)">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section hero-layout">
+            <div class="hero-media">
+                <video id="hero-video" src="mee.mp4" autoplay muted playsinline></video>
+                <script>
+                    const video = document.getElementById('hero-video');
+                    video.addEventListener('ended', () => {
+                        setTimeout(() => {
+                            video.play();
+                        }, 3000);
+                    });
+                </script>
+            </div>
+            <div class="hero-content">
+                <div class="role-badge">Aspiring UX / Web Designer</div>
+                <h1 id="main-heading">I mix <span class="accent-text">design</span>, 3D art, and code to learn how to build the web.</h1>
+            </div>
+        </section>
+
+        <section class="proof-block">
+            <div class="proof-item">
+                <div class="proof-number">&lt; 1 min</div>
+                <div class="proof-desc">AI 3D Generation</div>
+            </div>
+            <div class="proof-item">
+                <div class="proof-number">100+</div>
+                <div class="proof-desc">Hours Saved with AI</div>
+            </div>
+            <div class="proof-item">
+                <div class="proof-number">2+</div>
+                <div class="proof-desc">Core Stacks Learned</div>
+            </div>
+        </section>
+
+        <section id="about" class="section-wrapper">
+            <div class="section-sidebar">
+                <h2>About</h2>
+            </div>
+            <div class="section-content">
+                <h3 style="font-size: 2.5rem; margin-bottom: 1.5rem; text-transform: none; font-weight: 800;">UX and Web Design student</h3>
+                
+                <p style="font-size: 1.2rem; margin-bottom: 1.5rem;">I design clean web interfaces and experiment with AI tools to bring 3D art into the browser.</p>
+                
+                <p style="font-size: 1.2rem; margin-bottom: 2rem;">I am an aspiring designer who loves figuring out how to make cool ideas actually work on screen. I enjoy the hands-on part of projects: setting up UI components, working out interaction rules, and exploring new workflows (like using AI to speed up 3D modeling). My best work sits right between interface design, prototyping, and trying to code something outside of my comfort zone.</p>
+
+                <p style="font-size: 1.1rem; color: var(--accent-color); font-weight: 800; text-transform: uppercase;">For design leads hiring an eager, systems-curious intern or junior designer</p>
+            </div>
+        </section>
+
+        <section id="workflow" class="section-wrapper">
+            <div class="section-sidebar">
+                <h2>Process</h2>
+                <p style="margin-top: 1rem;">Experimenting with new tools and workflows to speed up prototyping and focus on the user experience.</p>
+            </div>
+            <div class="section-content">
+                <ul class="brutalist-list">
+                    <li>
+                        <strong>AI & 3D Prototyping</strong> 
+                        I use AI tools to generate 3D assets quickly in Blender, so I can spend more time designing the actual interface. Instead of spending weeks learning complex 3D software from scratch, I experiment with natural language prompts to automate asset creation. This lets me rapidly prototype ideas and test how they feel in a real web environment without getting bogged down in manual modeling.
+                    </li>
+                    <li>
+                        <strong>Coding & Building</strong> 
+                        I like bridging the gap between a design mockup and the final coded page, figuring out how things should actually work in the browser. A static design file only tells half the story. I enjoy diving into HTML and CSS to ensure that layouts are responsive, typography scales correctly, and the overall user experience perfectly matches the original vision.
+                    </li>
+                    <li>
+                        <strong>Content Management</strong> 
+                        Combining front-end design with back-end tools like WordPress and MariaDB to make sites that are easy to update. I believe good design shouldn't just look pretty; it should be functional. By learning how to hook up databases and content management systems, I ensure that the interfaces I design can actually hold real, dynamic data for clients or athletes.
+                    </li>
+                    <li>
+                        <strong>AI Tool Stack</strong> 
+                        I integrate modern AI into my creative process to prototype faster and build smarter. I use <strong>Higgsfield</strong> for dynamic image and video generation, <strong>Gemini</strong> for complex prompting and ideation, <strong>Antigravity</strong> as my primary agentic web-building assistant, and a <strong>Blender + AI Agent</strong> pipeline for rapid 3D model creation.
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="projects" class="section-wrapper">
+            <div class="section-sidebar">
+                <h2>Selected Work</h2>
+            </div>
+            <div class="section-content">
+                
+                <article class="project-card">
+                    <div class="card-image" style="padding: 0; background: none; border-bottom: none;">
+                        <img src="saturninblender.JPG" alt="Saturn generated in Blender via MCP" style="width: 100%; height: 100%; object-fit: cover; border-bottom: 2px solid var(--border-color);">
+                    </div>
+                    <div class="card-content">
+                        <h3>Museum of Our Universe</h3>
+                        <p>A student project exploring our solar system through interactive 3D models, built by experimenting with AI-to-Blender workflows.</p>
+                        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                            <a href="project.html" class="brutalist-button">View Case Study &rarr;</a>
+                            <a href="https://mitbla.github.io/Space-Museum/" class="brutalist-button" target="_blank" rel="noopener noreferrer">View Live Site &nearr;</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="card-image" style="padding: 0; background: none; border-bottom: none;">
+                        <img src="workout runners.jpg" alt="Runner's Workout Tracker Silhouette" style="width: 100%; height: 100%; object-fit: cover; border-bottom: 2px solid var(--border-color);">
+                    </div>
+                    <div class="card-content">
+                        <h3>Runner’s Workout Tracker</h3>
+                        <p>A web publishing class project designing a fitness tracking UI to help athletes monitor their progress, built using WordPress and a MariaDB database.</p>
+                        <a href="project-runner.html" class="brutalist-button">View Case Study &rarr;</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="looking-for" class="section-wrapper" style="border-bottom: none;">
+            <div class="section-sidebar">
+                <h2>Looking For</h2>
+            </div>
+            <div class="section-content">
+                <p style="font-size: 1.5rem; font-weight: 800; margin-bottom: 2rem;">Agencies and creative teams looking for an eager design intern who can help take a digital experience from initial mockup to final code.</p>
+                
+                <p style="font-size: 1.2rem; margin-bottom: 2rem;">I care most about designing clear interfaces, exploring new AI design workflows, and building sites that leave a great first impression.</p>
+
+                <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                    <a href="#" onclick="openContactModal(event)" class="brutalist-button">Email Mitchell</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Mitchell Blancas &copy; 2026 / Aspiring UX & Web Designer</p>
+    </footer>
+    <div id="contact-modal" class="modal-overlay" onclick="closeContactModal(event)">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closeContactModal(event)">&times;</button>
+            <h2 style="margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.5rem; font-size: 2rem;">Mitchell Blancas</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 0.5rem; font-family: var(--font-mono);"><strong>EMAIL:</strong> <a href="mailto:mitchellwhites97@gmail.com" class="accent-text" style="text-decoration: none;">mitchellwhites97@gmail.com</a></p>
+            <p style="font-size: 1.2rem; font-family: var(--font-mono);"><strong>PHONE:</strong> xxx-xxx-xxxx</p>
+        </div>
+    </div>
+    <script>
+        function openContactModal(e) {
+            if(e) e.preventDefault();
+            document.getElementById('contact-modal').classList.add('active');
+        }
+        function closeContactModal(e) {
+            if(e) e.preventDefault();
+            document.getElementById('contact-modal').classList.remove('active');
+        }
+    </script>
+</body>
+</html>

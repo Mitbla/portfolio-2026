@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Museum of Our Universe | Mitchell Blancas</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header>
+        <div class="logo" style="display: flex; align-items: center;">
+            Mitchell Blancas 
+            <span style="font-size: 0.8rem; color: var(--accent-color); font-family: var(--font-mono); font-weight: 600; margin-left: 1rem;">NUTLEY, NJ | Open to UX Design and Web Design Internships</span>
+        </div>
+        <nav aria-label="Main Navigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#workflow">Process</a></li>
+                <li><a href="index.html#projects" class="active">Work</a></li>
+                <li><a href="#" onclick="openContactModal(event)">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="detail-header">
+            <div class="role-badge">Case Study</div>
+            <h1 class="accent-text">Museum of Our Universe</h1>
+            <p style="font-size: 1.5rem; max-width: 800px; font-weight: 600; margin-bottom: 2rem;">A student project exploring our solar system through interactive 3D models, built by experimenting with AI workflows.</p>
+            <a href="https://mitbla.github.io/Space-Museum/" class="brutalist-button" target="_blank" rel="noopener noreferrer">Visit Live Museum &nearr;</a>
+        </section>
+
+        <section class="section-wrapper" style="border-bottom: none;">
+            <div class="section-sidebar">
+                <h2>My Process</h2>
+            </div>
+            <div class="section-content">
+                <p style="font-size: 1.2rem; margin-bottom: 2rem;">I wanted to build a 3D space museum but didn't have hundreds of hours to manually model planets. I needed a faster way to prototype.</p>
+                
+                <p style="font-size: 1.2rem; margin-bottom: 2rem;">Instead of manually sculpting, I learned how to connect an AI agent to Blender using the Model Context Protocol (MCP). By giving it text prompts (e.g., "Generate a high-fidelity model of Saturn with volumetric rings"), I was able to generate 3D planets like Saturn in under a minute, saving tons of time. After generating the assets, I also vibe-coded a full virtual space museum, importing and placing all the 3D models to create a complete interactive environment.</p>
+
+                <div class="media-placeholder" style="border: none; margin: 3rem 0; height: auto;">
+                    <img src="saturninblender.JPG" alt="Saturn generated in Blender via MCP" style="width: 100%; height: auto; display: block; border: 2px solid var(--border-color); box-shadow: 6px 6px 0px var(--accent-color);">
+                </div>
+
+                <h2 style="color: var(--accent-color); margin: 3rem 0 1rem; font-size: 2rem; text-transform: uppercase;">What I Learned</h2>
+                <ul class="brutalist-list">
+                    <li><strong>AI Prototyping</strong> Used MCP to automate Blender tasks and speed up 3D asset creation.</li>
+                    <li><strong>Web Optimization</strong> Exported 3D models into web-friendly GLB files.</li>
+                    <li><strong>Frontend Dev</strong> Rendered the assets on the page to create an interactive experience.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Mitchell Blancas &copy; 2026 / Aspiring UX & Web Designer</p>
+    </footer>
+    <div id="contact-modal" class="modal-overlay" onclick="closeContactModal(event)">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closeContactModal(event)">&times;</button>
+            <h2 style="margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.5rem; font-size: 2rem;">Mitchell Blancas</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 0.5rem; font-family: var(--font-mono);"><strong>EMAIL:</strong> <a href="mailto:mitchellwhites97@gmail.com" class="accent-text" style="text-decoration: none;">mitchellwhites97@gmail.com</a></p>
+            <p style="font-size: 1.2rem; font-family: var(--font-mono);"><strong>PHONE:</strong> xxx-xxx-xxxx</p>
+        </div>
+    </div>
+    <script>
+        function openContactModal(e) {
+            if(e) e.preventDefault();
+            document.getElementById('contact-modal').classList.add('active');
+        }
+        function closeContactModal(e) {
+            if(e) e.preventDefault();
+            document.getElementById('contact-modal').classList.remove('active');
+        }
+    </script>
+</body>
+</html>
