@@ -1,5 +1,8 @@
 # Portfolio 2026
 
+## 🚀 Live Portfolio Link
+[CLICK HERE TO VIEW MY SITE](https://mitbla.github.io/portfolio-2026/)
+
 Welcome to my portfolio! I am an aspiring **UX & Web Design Student**, focused on pushing the boundaries of web experiences through innovative AI workflows and authentic design. 
 
 ## Identity & Aesthetic
